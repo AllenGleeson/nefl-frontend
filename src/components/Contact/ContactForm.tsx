@@ -3,14 +3,15 @@
 import { useState, type FormEvent } from "react";
 import { ChevronDown, Send } from "lucide-react";
 import { buttonStyles } from "@/components/ui/Button";
+import DemoTip, { demoMessages, demoTipHost } from "@/components/ui/DemoTip";
 
-export const CONTACT_EMAIL = "info@nefl.ie";
+export const CONTACT_EMAIL = "info@summitfl.example";
 
 const topics = [
   "General enquiry",
   "Club affiliation / joining the league",
   "Fixtures and results",
-  "Pitch bookings at the MDL",
+  "Pitch bookings at Summit Park",
   "Referees",
   "Sponsorship and partnerships",
   "Website feedback",
@@ -22,8 +23,8 @@ const OTHER = "Other";
 const fieldCls =
   "w-full rounded-xl border border-[var(--md-outline-variant)] bg-[var(--md-surface-container-lowest)] px-4 py-3 text-[var(--md-on-surface)] placeholder:text-[var(--md-on-surface-variant)]/70 hover:border-[var(--md-outline)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--md-primary)]";
 
-// There is no server to send mail from (static site), so this opens the visitor's
-// email app with the message filled in, addressed to the league.
+// The site is display-only, so the form looks real but sending is disabled
+// (it used to open the visitor's email app with the message filled in).
 export default function ContactForm() {
   const [name, setName] = useState("");
   const [club, setClub] = useState("");
@@ -33,12 +34,8 @@ export default function ContactForm() {
   const isOther = topic === OTHER;
 
   const onSubmit = (e: FormEvent) => {
+    // Display-only demo: sending is disabled, so submitting does nothing.
     e.preventDefault();
-    const body = [message.trim(), "", "—", `Name: ${name.trim()}`, club.trim() && `Club: ${club.trim()}`]
-      .filter((line) => line !== "")
-      .join("\n");
-    const subject = isOther ? customTopic.trim() : topic;
-    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   };
 
   return (
@@ -86,10 +83,19 @@ export default function ContactForm() {
         <textarea required rows={5} value={message} onChange={(e) => setMessage(e.target.value)} className={`${fieldCls} resize-y`} />
       </label>
       <div className="sm:col-span-2 flex flex-col sm:flex-row sm:items-center gap-3">
-        <button type="submit" className={buttonStyles({ size: "lg" })}>
-          <Send className="w-4 h-4" aria-hidden />
-          Send message
-        </button>
+        {/* Disabled on the demo site; the tooltip explains why on hover or focus */}
+        <span className={`inline-flex self-start sm:self-auto ${demoTipHost}`}>
+          <button
+            type="button"
+            aria-disabled="true"
+            aria-describedby="send-disabled-tip"
+            className={buttonStyles({ size: "lg", className: "aria-disabled:hover:bg-[var(--md-primary)]" })}
+          >
+            <Send className="w-4 h-4" aria-hidden />
+            Send message
+          </button>
+          <DemoTip id="send-disabled-tip">{demoMessages.send}</DemoTip>
+        </span>
         <p className="text-xs text-[var(--md-on-surface-variant)]">
           This opens your email app with the message ready to send to {CONTACT_EMAIL}.
         </p>

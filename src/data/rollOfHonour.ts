@@ -1,5 +1,5 @@
-// NEFL roll of honour: every league, cup, shield and club award winner, newest first.
-// Source: https://nefl.ie/roll-of-honour/ (copied 29 October 2026). The source stops at 2019.
+// SFL roll of honour: every league, cup, shield and club award winner, newest first.
+// Real-world data kept from the original client build; stops at 2019.
 // Player of the Year and the awards given to people (referee, manager, special merit) are left out on purpose.
 // Team names are as the league recorded them ("Trim Celtic 2nds", "Kentstown Rovers"), so they don't always
 // match a club's current name. getClubHonours in utils/rollOfHonour.ts links them to clubs.

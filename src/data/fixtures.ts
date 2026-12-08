@@ -11,7 +11,7 @@ export type Match = {
   away_badge: string
   league: "Premier" | "Division1" | "Cup" | "Shield"
   season: string // e.g. "2025-26"
-  competition: string // e.g. "NEFL Premier League", "NEFL Cup"
+  competition: string // e.g. "SFL Premier League", "SFL Cup"
   venue?: string
   referee?: string
 }

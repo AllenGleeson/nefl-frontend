@@ -7,13 +7,6 @@ const nextConfig: NextConfig = {
   assetPrefix: basePath ? `${basePath}/` : undefined,
   images: {
     unoptimized: true,
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "i0.wp.com",
-        pathname: "/nefl.ie/**",
-      },
-    ],
   },
 };
 

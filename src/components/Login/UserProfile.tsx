@@ -18,12 +18,12 @@ export default function UserProfile() {
 
   useEffect(() => {
     if (typeof window !== 'undefined') {
-      const userData = localStorage.getItem('nefl_user');
+      const userData = localStorage.getItem('sfl_user');
       if (userData) {
         try {
           setUser(JSON.parse(userData));
         } catch {
-          localStorage.removeItem('nefl_user');
+          localStorage.removeItem('sfl_user');
         }
       }
     }
@@ -31,7 +31,7 @@ export default function UserProfile() {
 
   const handleLogout = () => {
     if (typeof window !== 'undefined') {
-      localStorage.removeItem('nefl_user');
+      localStorage.removeItem('sfl_user');
     }
     router.push('/login');
   };

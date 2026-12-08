@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Mail } from "lucide-react";
 import { buttonStyles } from "@/components/ui/Button";
+import DemoTip, { demoMessages, demoTipHost } from "@/components/ui/DemoTip";
 
 export default function AboutUs() {
   const [activeTab, setActiveTab] = useState<'about' | 'league' | 'contact'>('about');
@@ -38,7 +39,7 @@ export default function AboutUs() {
           {activeTab === 'about' && (
             <div className="text-center">
               <p className="text-[var(--md-on-surface-variant)] text-sm">
-                North Eastern Football League, formally MDL, has been providing football to the North East of Ireland for over 40 years.
+                The Summit Football League has been providing community football for over 40 years.
               </p>
             </div>
           )}
@@ -46,7 +47,7 @@ export default function AboutUs() {
           {activeTab === 'league' && (
             <div className="text-center">
               <p className="text-[var(--md-on-surface-variant)] mb-3 text-sm">
-                Serving the North East of Ireland for over four decades, we provide competitive football opportunities for clubs and players across the region.
+                Serving our community for over four decades, we provide competitive football opportunities for clubs and players across the region.
               </p>
               <p className="text-[var(--md-on-surface-variant)]/80 text-xs">
                 From grassroots to senior level, we&apos;re committed to developing football talent and fostering community spirit.
@@ -57,15 +58,16 @@ export default function AboutUs() {
           {activeTab === 'contact' && (
             <div className="text-center">
               <address className="not-italic text-[var(--md-on-surface-variant)] space-y-2 text-sm">
-                <p className="font-medium">North Eastern Football League</p>
-                <p>MDL Grounds, Trim Road</p>
-                <p>Navan, Co. Meath, C15 AK5V</p>
-                <p className="text-[var(--md-primary)] font-medium">087 285 6318</p>
+                <p className="font-medium">Summit Football League</p>
+                <p>Summit Park, Hillview Road</p>
+                <p>Dublin, D00 X000</p>
+                <p><span className={`text-[var(--md-primary)] font-medium inline-block ${demoTipHost}`}>01 555 0100<DemoTip>{demoMessages.phone}</DemoTip></span></p>
                 <p>
-                  <a href="mailto:info@nefl.ie" className={buttonStyles({ variant: "tonal", size: "sm" })}>
+                  <span className={buttonStyles({ variant: "tonal", size: "sm", className: demoTipHost })}>
                     <Mail className="w-4 h-4" aria-hidden />
-                    info@nefl.ie
-                  </a>
+                    info@summitfl.example
+                    <DemoTip>{demoMessages.email}</DemoTip>
+                  </span>
                 </p>
               </address>
             </div>
@@ -78,7 +80,7 @@ export default function AboutUs() {
           <div className="text-left">
             <h3 className="text-xl font-semibold mb-4 text-[var(--md-on-surface)]">About Us</h3>
             <p className="text-[var(--md-on-surface-variant)] text-base">
-              North Eastern Football League, formally MDL, has been providing football to the North East of Ireland for over 40 years.
+              The Summit Football League has been providing community football for over 40 years.
             </p>
           </div>
 
@@ -86,7 +88,7 @@ export default function AboutUs() {
           <div className="text-left">
             <h3 className="text-xl font-semibold mb-4 text-[var(--md-on-surface)]">Our League</h3>
             <p className="text-[var(--md-on-surface-variant)] mb-4 text-base">
-              Serving the North East of Ireland for over four decades, we provide competitive football opportunities for clubs and players across the region.
+              Serving our community for over four decades, we provide competitive football opportunities for clubs and players across the region.
             </p>
             <p className="text-[var(--md-on-surface-variant)]/80 text-sm">
               From grassroots to senior level, we&apos;re committed to developing football talent and fostering community spirit.
@@ -97,15 +99,16 @@ export default function AboutUs() {
           <div className="text-left">
             <h3 className="text-xl font-semibold mb-4 text-[var(--md-on-surface)]">Contact</h3>
             <address className="not-italic text-[var(--md-on-surface-variant)] space-y-2 text-base">
-              <p className="font-medium">North Eastern Football League</p>
-              <p>MDL Grounds, Trim Road</p>
-              <p>Navan, Co. Meath, C15 AK5V</p>
-              <p className="text-[var(--md-primary)] font-medium">087 285 6318</p>
+              <p className="font-medium">Summit Football League</p>
+              <p>Summit Park, Hillview Road</p>
+              <p>Dublin, D00 X000</p>
+              <p><span className={`text-[var(--md-primary)] font-medium inline-block ${demoTipHost}`}>01 555 0100<DemoTip>{demoMessages.phone}</DemoTip></span></p>
               <p>
-                <a href="mailto:info@nefl.ie" className={buttonStyles({ variant: "tonal", size: "sm" })}>
+                <span className={buttonStyles({ variant: "tonal", size: "sm", className: demoTipHost })}>
                     <Mail className="w-4 h-4" aria-hidden />
-                    info@nefl.ie
-                  </a>
+                    info@summitfl.example
+                    <DemoTip>{demoMessages.email}</DemoTip>
+                  </span>
               </p>
             </address>
           </div>

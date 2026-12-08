@@ -6,12 +6,12 @@ import BackToTop from "@/components/ui/BackToTop";
 import { assetUrl } from "@/utils/assetUrl";
 
 export const metadata: Metadata = {
-  title: "NEFL",
-  description: "The Official North East Football League Site",
+  title: "SFL",
+  description: "The Official Summit Football League Site",
   icons: {
-    icon: assetUrl("/images/nefl-logo.webp"),
-    shortcut: assetUrl("/images/nefl-logo.webp"),
-    apple: assetUrl("/images/nefl-logo.webp"),
+    icon: assetUrl("/images/sfl-logo.svg"),
+    shortcut: assetUrl("/images/sfl-logo.svg"),
+    apple: assetUrl("/images/sfl-logo.svg"),
   },
 };
 

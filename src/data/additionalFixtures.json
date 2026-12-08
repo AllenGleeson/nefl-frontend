@@ -21,7 +21,7 @@
             "away_badge": "/images/clublogos/Albion-New-Crest.webp",
             "league": "Premier",
             "season": "2025-26",
-            "competition": "NEFL Premier League",
+            "competition": "SFL Premier League",
             "venue": "Rock Park",
             "referee": "John Murphy"
           },
@@ -36,7 +36,7 @@
             "away_badge": "/images/clublogos/quay-celtic-fc-crest.webp",
             "league": "Premier",
             "season": "2025-26",
-            "competition": "NEFL Premier League",
+            "competition": "SFL Premier League",
             "venue": "Glenmuir Ground",
             "referee": "Sarah O'Brien"
           }
@@ -59,7 +59,7 @@
             "away_badge": "/images/clublogos/JFC-club-mark.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Torro Sports Centre",
             "referee": "Mike Walsh"
           },
@@ -76,7 +76,7 @@
             "away_badge": "/images/clublogos/Ardee-Celtic.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Robinstown Ground",
             "referee": "Lisa Kelly"
           },
@@ -91,7 +91,7 @@
             "away_badge": "/images/clublogos/Athboy-Celtic-Logo.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Kingscourt Park",
             "referee": "Tom O'Connor"
           }
@@ -114,7 +114,7 @@
             "away_badge": "/images/logos/UHY_Logo.webp",
             "league": "Division2",
             "season": "2025-26",
-            "competition": "NEFL Division 2",
+            "competition": "SFL Division 2",
             "venue": "BJD Ground",
             "referee": "David Murphy"
           },
@@ -129,7 +129,7 @@
             "away_badge": "/images/clublogos/Termonfeckin-Celtic-FC.webp",
             "league": "Division2",
             "season": "2025-26",
-            "competition": "NEFL Division 2",
+            "competition": "SFL Division 2",
             "venue": "Enfield Park",
             "referee": "Emma Walsh"
           }
@@ -159,7 +159,7 @@
             "away_badge": "/images/clublogos/Carrick-Rovers-AFC-crest.webp",
             "league": "Premier",
             "season": "2025-26",
-            "competition": "NEFL Premier League",
+            "competition": "SFL Premier League",
             "venue": "Parkvilla Stadium",
             "referee": "John Murphy"
           },
@@ -174,7 +174,7 @@
             "away_badge": "/images/clublogos/kentstwon-rovers-fc-crest.webp",
             "league": "Premier",
             "season": "2025-26",
-            "competition": "NEFL Premier League",
+            "competition": "SFL Premier League",
             "venue": "Bellurgan Park",
             "referee": "Sarah O'Brien"
           }
@@ -197,7 +197,7 @@
             "away_badge": "/images/clublogos/Navan-Town-Cosmos.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Walshestown Ground",
             "referee": "Mike Walsh"
           },
@@ -214,7 +214,7 @@
             "away_badge": "/images/clublogos/Robinstown-FC-crest.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Johnstown Park",
             "referee": "Lisa Kelly"
           },
@@ -229,7 +229,7 @@
             "away_badge": "/images/clublogos/Torro-Utd-Crest-2020.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Ardee Sports Centre",
             "referee": "Tom O'Connor"
           }
@@ -252,7 +252,7 @@
             "away_badge": "/images/clublogos/Monaghan-Town-FC-.webp",
             "league": "Division3",
             "season": "2025-26",
-            "competition": "NEFL Division 3",
+            "competition": "SFL Division 3",
             "venue": "Monaghan United Ground",
             "referee": "David Murphy"
           },
@@ -267,7 +267,7 @@
             "away_badge": "/images/clublogos/rossin-rovers-crest.webp",
             "league": "Division3",
             "season": "2025-26",
-            "competition": "NEFL Division 3",
+            "competition": "SFL Division 3",
             "venue": "Cootehill Park",
             "referee": "Emma Walsh"
           }
@@ -297,7 +297,7 @@
             "away_badge": "/images/clublogos/trim-celtic-crest.webp",
             "league": "Premier",
             "season": "2025-26",
-            "competition": "NEFL Premier League",
+            "competition": "SFL Premier League",
             "venue": "Duleek Sports Ground",
             "referee": "John Murphy"
           },
@@ -312,7 +312,7 @@
             "away_badge": "/images/clublogos/rock-celtic-fc-crest.webp",
             "league": "Premier",
             "season": "2025-26",
-            "competition": "NEFL Premier League",
+            "competition": "SFL Premier League",
             "venue": "Quay Park",
             "referee": "Sarah O'Brien"
           }
@@ -335,7 +335,7 @@
             "away_badge": "/images/clublogos/Walshestown.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Athboy Sports Centre",
             "referee": "Mike Walsh"
           },
@@ -350,7 +350,7 @@
             "away_badge": "/images/clublogos/JFC-club-mark.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Kingscourt Park",
             "referee": "Lisa Kelly"
           },
@@ -365,7 +365,7 @@
             "away_badge": "/images/clublogos/trim-celtic-crest.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Navan Sports Centre",
             "referee": "Tom O'Connor"
           }
@@ -388,7 +388,7 @@
             "away_badge": "/images/clublogos/enfield-celtic-fc-crest.webp",
             "league": "Division2",
             "season": "2025-26",
-            "competition": "NEFL Division 2",
+            "competition": "SFL Division 2",
             "venue": "Black Bull Ground",
             "referee": "David Murphy"
           },
@@ -403,7 +403,7 @@
             "away_badge": "/images/clublogos/Trim-Town-Crest.webp",
             "league": "Division2",
             "season": "2025-26",
-            "competition": "NEFL Division 2",
+            "competition": "SFL Division 2",
             "venue": "Oldcastle Ground",
             "referee": "Emma Walsh"
           }
@@ -433,7 +433,7 @@
             "away_badge": "/images/clublogos/bellurgan-united-crest.webp",
             "league": "Premier",
             "season": "2025-26",
-            "competition": "NEFL Premier League",
+            "competition": "SFL Premier League",
             "venue": "Navan Sports Centre",
             "referee": "John Murphy"
           },
@@ -448,7 +448,7 @@
             "away_badge": "/images/clublogos/kentstwon-rovers-fc-crest.webp",
             "league": "Premier",
             "season": "2025-26",
-            "competition": "NEFL Premier League",
+            "competition": "SFL Premier League",
             "venue": "Glenmuir Ground",
             "referee": "Sarah O'Brien"
           }
@@ -471,7 +471,7 @@
             "away_badge": "/images/clublogos/Torro-Utd-Crest-2020.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Robinstown Ground",
             "referee": "Mike Walsh"
           },
@@ -488,7 +488,7 @@
             "away_badge": "/images/clublogos/kingscourt-harps-afc-crest.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Ardee Sports Centre",
             "referee": "Lisa Kelly"
           },
@@ -503,7 +503,7 @@
             "away_badge": "/images/clublogos/Athboy-Celtic-Logo.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Johnstown Park",
             "referee": "Tom O'Connor"
           }
@@ -526,7 +526,7 @@
             "away_badge": "/images/clublogos/Electro-Celtic-FC-crest.webp",
             "league": "Division3A",
             "season": "2025-26",
-            "competition": "NEFL Division 3A",
+            "competition": "SFL Division 3A",
             "venue": "Aston Ground",
             "referee": "David Murphy"
           },
@@ -541,7 +541,7 @@
             "away_badge": "/images/clublogos/Castle-Villa.webp",
             "league": "Division3A",
             "season": "2025-26",
-            "competition": "NEFL Division 3A",
+            "competition": "SFL Division 3A",
             "venue": "Longwood Park",
             "referee": "Emma Walsh"
           }
@@ -571,7 +571,7 @@
             "away_badge": "/images/clublogos/parkvilla-fc-crest.webp",
             "league": "Premier",
             "season": "2025-26",
-            "competition": "NEFL Premier League",
+            "competition": "SFL Premier League",
             "venue": "Rock Park",
             "referee": "John Murphy"
           },
@@ -586,7 +586,7 @@
             "away_badge": "/images/clublogos/duleek-afc-crest.webp",
             "league": "Premier",
             "season": "2025-26",
-            "competition": "NEFL Premier League",
+            "competition": "SFL Premier League",
             "venue": "Carrick Sports Ground",
             "referee": "Sarah O'Brien"
           }
@@ -609,7 +609,7 @@
             "away_badge": "/images/clublogos/JFC-club-mark.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Walshestown Ground",
             "referee": "Mike Walsh"
           },
@@ -624,7 +624,7 @@
             "away_badge": "/images/clublogos/Robinstown-FC-crest.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Torro Sports Centre",
             "referee": "Lisa Kelly"
           },
@@ -639,7 +639,7 @@
             "away_badge": "/images/clublogos/Ardee-Celtic.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Navan Sports Centre",
             "referee": "Tom O'Connor"
           }
@@ -662,7 +662,7 @@
             "away_badge": "/images/clublogos/CootehillHarpsCrest.webp",
             "league": "Division4",
             "season": "2025-26",
-            "competition": "NEFL Division 4",
+            "competition": "SFL Division 4",
             "venue": "BJD Ground",
             "referee": "David Murphy"
           },
@@ -677,7 +677,7 @@
             "away_badge": "/images/clublogos/Fordrew-Rovers-.webp",
             "league": "Division4",
             "season": "2025-26",
-            "competition": "NEFL Division 4",
+            "competition": "SFL Division 4",
             "venue": "OMP Ground",
             "referee": "Emma Walsh"
           }
@@ -707,7 +707,7 @@
             "away_badge": "/images/clublogos/Albion-New-Crest.webp",
             "league": "Premier",
             "season": "2025-26",
-            "competition": "NEFL Premier League",
+            "competition": "SFL Premier League",
             "venue": "Quay Park",
             "referee": "John Murphy"
           },
@@ -722,7 +722,7 @@
             "away_badge": "/images/clublogos/glenmore-united-fc-crest.webp",
             "league": "Premier",
             "season": "2025-26",
-            "competition": "NEFL Premier League",
+            "competition": "SFL Premier League",
             "venue": "Trim Sports Centre",
             "referee": "Sarah O'Brien"
           }
@@ -745,7 +745,7 @@
             "away_badge": "/images/clublogos/Walshestown.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Johnstown Park",
             "referee": "Mike Walsh"
           },
@@ -762,7 +762,7 @@
             "away_badge": "/images/clublogos/Torro-Utd-Crest-2020.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Athboy Sports Centre",
             "referee": "Lisa Kelly"
           },
@@ -777,7 +777,7 @@
             "away_badge": "/images/clublogos/Robinstown-FC-crest.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Kingscourt Park",
             "referee": "Tom O'Connor"
           }
@@ -800,7 +800,7 @@
             "away_badge": "/images/clublogos/NUFC-Badge.webp",
             "league": "Division3",
             "season": "2025-26",
-            "competition": "NEFL Division 3",
+            "competition": "SFL Division 3",
             "venue": "Rossin Ground",
             "referee": "David Murphy"
           },
@@ -815,7 +815,7 @@
             "away_badge": "/images/clublogos/glenmore-united-fc-crest.webp",
             "league": "Division3",
             "season": "2025-26",
-            "competition": "NEFL Division 3",
+            "competition": "SFL Division 3",
             "venue": "Termonfeckin Ground",
             "referee": "Emma Walsh"
           }
@@ -845,7 +845,7 @@
             "away_badge": "/images/clublogos/rock-celtic-fc-crest.webp",
             "league": "Premier",
             "season": "2025-26",
-            "competition": "NEFL Premier League",
+            "competition": "SFL Premier League",
             "venue": "Bellurgan Park",
             "referee": "John Murphy"
           },
@@ -860,7 +860,7 @@
             "away_badge": "/images/clublogos/Carrick-Rovers-AFC-crest.webp",
             "league": "Premier",
             "season": "2025-26",
-            "competition": "NEFL Premier League",
+            "competition": "SFL Premier League",
             "venue": "Kentstown Park",
             "referee": "Sarah O'Brien"
           }
@@ -883,7 +883,7 @@
             "away_badge": "/images/clublogos/JFC-club-mark.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Ardee Sports Centre",
             "referee": "Mike Walsh"
           },
@@ -900,7 +900,7 @@
             "away_badge": "/images/clublogos/Athboy-Celtic-Logo.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Robinstown Ground",
             "referee": "Lisa Kelly"
           },
@@ -915,7 +915,7 @@
             "away_badge": "/images/clublogos/kingscourt-harps-afc-crest.webp",
             "league": "Division1",
             "season": "2025-26",
-            "competition": "NEFL Division 1",
+            "competition": "SFL Division 1",
             "venue": "Torro Sports Centre",
             "referee": "Tom O'Connor"
           }
@@ -938,7 +938,7 @@
             "away_badge": "/images/clublogos/duleek-afc-crest.webp",
             "league": "Division2",
             "season": "2025-26",
-            "competition": "NEFL Division 2",
+            "competition": "SFL Division 2",
             "venue": "BJD Ground",
             "referee": "David Murphy"
           },
@@ -953,7 +953,7 @@
             "away_badge": "/images/logos/UHY_Logo.webp",
             "league": "Division2",
             "season": "2025-26",
-            "competition": "NEFL Division 2",
+            "competition": "SFL Division 2",
             "venue": "Virginia Ground",
             "referee": "Emma Walsh"
           }

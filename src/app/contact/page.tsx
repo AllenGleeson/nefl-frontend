@@ -3,15 +3,16 @@ import Image from "next/image";
 import { Navigation } from "lucide-react";
 import { buttonStyles } from "@/components/ui/Button";
 import ContactForm from "@/components/Contact/ContactForm";
+import { assetUrl } from "@/utils/assetUrl";
+import DemoTip, { demoMessages, demoTipHost } from "@/components/ui/DemoTip";
 
 export const metadata: Metadata = {
-  title: "Contact | NEFL",
-  description: "Get in touch with the North East Football League: address, phone, email and directions to the MDL grounds in Navan.",
+  title: "Contact | SFL",
+  description: "Get in touch with the Summit Football League: address, phone, email and directions to Summit Park.",
 };
 
-const MAP_QUERY = encodeURIComponent("MDL Grounds, Trim Road, Navan, Co. Meath, C15 AK5V");
+const MAP_QUERY = encodeURIComponent("Dublin, Ireland");
 const MAP_EMBED = `https://www.google.com/maps?q=${MAP_QUERY}&z=15&output=embed`;
-const DIRECTIONS = `https://www.google.com/maps/dir/?api=1&destination=${MAP_QUERY}`;
 
 export default function ContactPage() {
   return (
@@ -19,7 +20,7 @@ export default function ContactPage() {
       {/* Header */}
       <header className="relative isolate overflow-hidden bg-[var(--md-primary)] text-[var(--md-on-primary)]">
         <Image
-          src="https://i0.wp.com/nefl.ie/wp-content/uploads/2021/02/MDL-Aerial-Shots-03..jpg"
+          src={assetUrl("/images/fixturepage.jpg")}
           alt=""
           fill
           priority
@@ -42,11 +43,11 @@ export default function ContactPage() {
           <section className="lg:col-span-2" aria-labelledby="map-title">
             <h2 id="map-title" className="text-2xl font-bold text-[var(--md-on-surface)]">Find us</h2>
             <p className="mt-1 text-[var(--md-on-surface-variant)]">
-              The league&apos;s home at the MDL grounds, two miles from Navan on the Trim Road.
+              The league&apos;s home at Summit Park, on the edge of the city.
             </p>
             <div className="mt-4 overflow-hidden rounded-2xl border border-[var(--md-outline-variant)] shadow-lg bg-[var(--md-surface-container)]">
               <iframe
-                title="Map showing the MDL Grounds, Trim Road, Navan"
+                title="Map showing Summit Park"
                 src={MAP_EMBED}
                 className="block w-full h-80 lg:h-[26rem] border-0"
                 loading="lazy"
@@ -54,15 +55,11 @@ export default function ContactPage() {
                 allowFullScreen
               />
             </div>
-            <a
-              href={DIRECTIONS}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={buttonStyles({ fullWidth: true, className: "mt-4" })}
-            >
+            <span className={buttonStyles({ fullWidth: true, className: `mt-4 ${demoTipHost}` })}>
               <Navigation className="w-4 h-4" aria-hidden />
               Get directions in Google Maps
-            </a>
+              <DemoTip>{demoMessages.directions}</DemoTip>
+            </span>
           </section>
 
           <section

@@ -98,7 +98,7 @@ export default function ClubsList({ currentUser }: Props) {
     } else {
       const id = values.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
       // League membership is managed on the Leagues page
-      setClubs((list) => [...list, { id, logo: '/images/nefl-logo.webp', status: 'active', leagues: [], ...values }]);
+      setClubs((list) => [...list, { id, logo: '/images/sfl-logo.svg', status: 'active', leagues: [], ...values }]);
       setNotice(`${values.name} added.`);
     }
     setEditing(undefined);

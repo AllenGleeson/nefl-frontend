@@ -2,15 +2,15 @@ import { leagueTablesDataLong } from "@/data/leagueTablesDataLong"
 
 // Map competition names to league names
 const competitionToLeagueMap: Record<string, string> = {
-  "NEFL Premier League": "UHY Farrelly Dawe White Premier Division",
-  "NEFL Division 1": "O Neills Sportswear Division 1",
-  "NEFL Division 2": "PM Blinds & Shutters Division 2",
-  "NEFL Division 3": "Superior Racking & Shelving Division 3",
-  "NEFL Division 3A": "Superior Racking & Shelving Division 3A",
-  "NEFL Division 4": "Superior Racking & Shelving Division 4",
-  "NEFL Womens Premier League": "UHY Farrelly Dawe White Womens Premier Division",
-  "NEFL Womens Division 1": "UHY Farrelly Dawe White Womens Division 1",
-  "NEFL Womens Division 2": "UHY Farrelly Dawe White Division 2",
+  "SFL Premier League": "UHY Farrelly Dawe White Premier Division",
+  "SFL Division 1": "O Neills Sportswear Division 1",
+  "SFL Division 2": "PM Blinds & Shutters Division 2",
+  "SFL Division 3": "Superior Racking & Shelving Division 3",
+  "SFL Division 3A": "Superior Racking & Shelving Division 3A",
+  "SFL Division 4": "Superior Racking & Shelving Division 4",
+  "SFL Womens Premier League": "UHY Farrelly Dawe White Womens Premier Division",
+  "SFL Womens Division 1": "UHY Farrelly Dawe White Womens Division 1",
+  "SFL Womens Division 2": "UHY Farrelly Dawe White Division 2",
 }
 
 // Get league name for a match based on teams

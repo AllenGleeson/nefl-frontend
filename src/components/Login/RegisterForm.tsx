@@ -4,6 +4,7 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { buttonStyles } from "@/components/ui/Button";
+import DemoTip, { demoMessages, demoTipHost } from "@/components/ui/DemoTip";
 
 export default function RegisterForm() {
   const [formData, setFormData] = useState({
@@ -189,13 +190,15 @@ export default function RegisterForm() {
         />
         <label htmlFor="agreeToTerms" className="ml-2 block text-sm text-gray-700 leading-relaxed">
           I agree to the{' '}
-          <a href="/terms" className="text-[var(--md-primary)] hover:text-[var(--md-primary-hover)] underline">
+          <span className={`text-[var(--md-primary)] hover:text-[var(--md-primary-hover)] underline ${demoTipHost}`}>
             Terms and Conditions
-          </a>{' '}
+            <DemoTip>{demoMessages.page}</DemoTip>
+          </span>{' '}
           and{' '}
-          <a href="/privacy" className="text-[var(--md-primary)] hover:text-[var(--md-primary-hover)] underline">
+          <span className={`text-[var(--md-primary)] hover:text-[var(--md-primary-hover)] underline ${demoTipHost}`}>
             Privacy Policy
-          </a>
+            <DemoTip>{demoMessages.page}</DemoTip>
+          </span>
         </label>
       </div>
 

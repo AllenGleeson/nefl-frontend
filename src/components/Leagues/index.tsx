@@ -33,7 +33,7 @@ export default function LeaguesIndex() {
             </p>
           )}
           <h1 className="mt-1 text-3xl sm:text-4xl font-bold">Leagues</h1>
-          <p className="mt-2 text-white/80">Standings and head-to-head results for every NEFL division.</p>
+          <p className="mt-2 text-white/80">Standings and head-to-head results for every SFL division.</p>
         </div>
       </header>
 

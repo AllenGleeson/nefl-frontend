@@ -1,5 +1,6 @@
 import { FaEnvelope, FaPhone } from "react-icons/fa6";
 import ClubSection from "./ClubSection";
+import DemoTip, { demoMessages, demoTipHost } from "@/components/ui/DemoTip";
 
 export type ClubContact = {
   name: string;
@@ -42,16 +43,18 @@ export default function ClubContacts({ contacts }: ClubContactsProps) {
               <p className="text-xs uppercase tracking-wider text-[var(--md-on-surface-variant)]">{c.role}</p>
               <div className="mt-1.5 flex flex-col gap-1">
                 {c.phone && (
-                  <a href={`tel:${c.phone.replace(/\s/g, "")}`} className={linkClass}>
+                  <span className={`${linkClass} ${demoTipHost}`}>
                     <FaPhone className="w-3.5 h-3.5 shrink-0" aria-hidden />
                     {c.phone}
-                  </a>
+                    <DemoTip>{demoMessages.phone}</DemoTip>
+                  </span>
                 )}
                 {c.email && (
-                  <a href={`mailto:${c.email}`} className={linkClass}>
+                  <span className={`${linkClass} ${demoTipHost}`}>
                     <FaEnvelope className="w-3.5 h-3.5 shrink-0" aria-hidden />
                     {c.email}
-                  </a>
+                    <DemoTip>{demoMessages.email}</DemoTip>
+                  </span>
                 )}
               </div>
             </div>

@@ -56,17 +56,17 @@ export const statusBadge: Record<UserStatus, string> = {
 };
 
 export const adminUsers: AdminUser[] = [
-  { id: "u1", name: "John Smith", username: "john.smith", email: "john.smith@nefl.ie", role: "admin", status: "active", lastActive: "2025-10-28T16:42:00", addedAt: "2023-01-15" },
-  { id: "u2", name: "Rachel Green", username: "rachel.green", email: "rachel.green@nefl.ie", role: "admin", status: "active", lastActive: "2025-10-26T02:15:00", addedAt: "2023-02-01" },
-  { id: "u3", name: "Sarah Johnson", username: "sarah.johnson", email: "sarah.johnson@nefl.ie", role: "editor", status: "active", lastActive: "2025-10-28T14:05:00", addedAt: "2023-03-10" },
-  { id: "u4", name: "Lisa Anderson", username: "lisa.anderson", email: "lisa.anderson@nefl.ie", role: "editor", status: "active", lastActive: "2025-10-26T18:02:00", addedAt: "2023-08-22" },
-  { id: "u5", name: "Mike Wilson", username: "mike.wilson", email: "mike.wilson@nefl.ie", role: "editor", status: "active", lastActive: "2025-10-28T11:20:00", addedAt: "2024-01-05" },
-  { id: "u6", name: "Emma Davis", username: "emma.davis", email: "emma.davis@nefl.ie", role: "editor", status: "active", lastActive: "2025-10-27T19:10:00", addedAt: "2024-02-14" },
-  { id: "u7", name: "Tom Wilson", username: "tom.wilson", email: "tom.wilson@nefl.ie", role: "editor", status: "active", lastActive: "2025-10-24T09:30:00", addedAt: "2024-06-01" },
-  { id: "u8", name: "David Brown", username: "david.brown", email: "secretary@parkvillafc.ie", role: "editor", status: "active", club: "Parkvilla FC", lastActive: "2025-10-20T20:12:00", addedAt: "2024-09-03" },
-  { id: "u9", name: "Aoife Byrne", username: "aoife.byrne", email: "aoife@bellurganutd.ie", role: "editor", status: "invited", club: "Bellurgan United", lastActive: "", addedAt: "2025-10-27" },
-  { id: "u10", name: "Ciarán Murphy", username: "ciaran.murphy", email: "ciaran.murphy@nefl.ie", role: "editor", status: "invited", lastActive: "", addedAt: "2025-10-25" },
-  { id: "u11", name: "Paul Kelly", username: "paul.kelly", email: "paul.kelly@nefl.ie", role: "editor", status: "suspended", lastActive: "2025-06-02T10:00:00", addedAt: "2023-11-12" },
+  { id: "u1", name: "John Smith", username: "john.smith", email: "john.smith@summitfl.example", role: "admin", status: "active", lastActive: "2025-10-28T16:42:00", addedAt: "2023-01-15" },
+  { id: "u2", name: "Rachel Green", username: "rachel.green", email: "rachel.green@summitfl.example", role: "admin", status: "active", lastActive: "2025-10-26T02:15:00", addedAt: "2023-02-01" },
+  { id: "u3", name: "Sarah Johnson", username: "sarah.johnson", email: "sarah.johnson@summitfl.example", role: "editor", status: "active", lastActive: "2025-10-28T14:05:00", addedAt: "2023-03-10" },
+  { id: "u4", name: "Lisa Anderson", username: "lisa.anderson", email: "lisa.anderson@summitfl.example", role: "editor", status: "active", lastActive: "2025-10-26T18:02:00", addedAt: "2023-08-22" },
+  { id: "u5", name: "Mike Wilson", username: "mike.wilson", email: "mike.wilson@summitfl.example", role: "editor", status: "active", lastActive: "2025-10-28T11:20:00", addedAt: "2024-01-05" },
+  { id: "u6", name: "Emma Davis", username: "emma.davis", email: "emma.davis@summitfl.example", role: "editor", status: "active", lastActive: "2025-10-27T19:10:00", addedAt: "2024-02-14" },
+  { id: "u7", name: "Tom Wilson", username: "tom.wilson", email: "tom.wilson@summitfl.example", role: "editor", status: "active", lastActive: "2025-10-24T09:30:00", addedAt: "2024-06-01" },
+  { id: "u8", name: "David Brown", username: "david.brown", email: "secretary@parkvillafc.example", role: "editor", status: "active", club: "Parkvilla FC", lastActive: "2025-10-20T20:12:00", addedAt: "2024-09-03" },
+  { id: "u9", name: "Aoife Byrne", username: "aoife.byrne", email: "aoife@bellurganutd.example", role: "editor", status: "invited", club: "Bellurgan United", lastActive: "", addedAt: "2025-10-27" },
+  { id: "u10", name: "Ciarán Murphy", username: "ciaran.murphy", email: "ciaran.murphy@summitfl.example", role: "editor", status: "invited", lastActive: "", addedAt: "2025-10-25" },
+  { id: "u11", name: "Paul Kelly", username: "paul.kelly", email: "paul.kelly@summitfl.example", role: "editor", status: "suspended", lastActive: "2025-06-02T10:00:00", addedAt: "2023-11-12" },
 ];
 
 /** The signed-in person (mock until real sign-in exists). Only admins can manage users. */

@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Mail, MapPin, Phone } from 'lucide-react';
 import { FaFacebookF, FaInstagram, FaXTwitter, FaYoutube } from 'react-icons/fa6';
 import { assetUrl } from '@/utils/assetUrl';
+import DemoTip, { demoMessages, demoTipHost } from "@/components/ui/DemoTip";
 import { buttonStyles } from '@/components/ui/Button';
 
 const exploreLinks = [
@@ -26,10 +27,10 @@ const socials: { name: string; url?: string; Icon: typeof FaFacebookF }[] = [
 ];
 
 const partners = [
-  { name: 'FAI', logo: '/images/logos/fai.webp', url: 'https://www.fai.ie' },
-  { name: 'Leinster FA', logo: '/images/logos/lfa.webp', url: 'https://www.leinsterfa.ie' },
-  { name: "O'Neills", logo: '/images/logos/oneills_logo.webp', url: 'https://www.oneills.com' },
-  { name: 'UHY Farrelly Dawe White', logo: '/images/logos/UHY_Logo.webp', url: 'https://www.uhy.ie' },
+  { name: 'FAI', logo: '/images/logos/fai.webp' },
+  { name: 'Leinster FA', logo: '/images/logos/lfa.webp' },
+  { name: "O'Neills", logo: '/images/logos/oneills_logo.webp' },
+  { name: 'UHY Farrelly Dawe White', logo: '/images/logos/UHY_Logo.webp' },
   { name: 'PM Blinds', logo: '/images/logos/pm-blinds.webp' },
   { name: 'Superior Racking', logo: '/images/logos/superior.webp' },
   { name: 'Conrad', logo: '/images/logos/conrad.webp' },
@@ -52,19 +53,19 @@ export default function Footer() {
           <div className="lg:col-span-4">
             <Link href="/" className="inline-flex items-center gap-3">
               <Image
-                src={assetUrl('/images/nefl-logo.webp')}
+                src={assetUrl('/images/sfl-logo.svg')}
                 alt=""
                 width={64}
                 height={64}
                 className="object-contain drop-shadow-md"
               />
               <span className="leading-tight">
-                <span className="block text-lg font-bold">North East Football League</span>
-                <span className="block text-xs text-[var(--md-primary-container)]">Incorporating MDL · Est. 1980</span>
+                <span className="block text-lg font-bold">Summit Football League</span>
+                <span className="block text-xs text-[var(--md-primary-container)]">Est. 1980</span>
               </span>
             </Link>
             <p className="mt-4 text-sm text-white/70 max-w-sm">
-              Competitive football for clubs and players across the North East of Ireland for over four decades.
+              Competitive football for clubs and players across the region for over four decades.
             </p>
             <ul className="mt-5 flex gap-2" aria-label="Social media">
               {socials.map(({ name, url, Icon }) => (
@@ -118,22 +119,24 @@ export default function Footer() {
               <p className="flex gap-3">
                 <MapPin className="w-4 h-4 mt-0.5 shrink-0 text-[var(--md-primary-container)]" aria-hidden />
                 <span>
-                  MDL Grounds, Trim Road
+                  Summit Park, Hillview Road
                   <br />
-                  Navan, Co. Meath, C15 AK5V
+                  Dublin, D00 X000
                 </span>
               </p>
               <p>
-                <a href="tel:+353872856318" className="flex gap-3 hover:text-white transition-colors">
+                <span className={`inline-flex gap-3 hover:text-white transition-colors ${demoTipHost}`}>
                   <Phone className="w-4 h-4 mt-0.5 shrink-0 text-[var(--md-primary-container)]" aria-hidden />
-                  087 285 6318
-                </a>
+                  01 555 0100
+                  <DemoTip>{demoMessages.phone}</DemoTip>
+                </span>
               </p>
               <p>
-                <a href="mailto:info@nefl.ie" className="flex gap-3 hover:text-white transition-colors">
+                <span className={`inline-flex gap-3 hover:text-white transition-colors ${demoTipHost}`}>
                   <Mail className="w-4 h-4 mt-0.5 shrink-0 text-[var(--md-primary-container)]" aria-hidden />
-                  info@nefl.ie
-                </a>
+                  info@summitfl.example
+                  <DemoTip>{demoMessages.email}</DemoTip>
+                </span>
               </p>
             </address>
           </div>
@@ -142,8 +145,8 @@ export default function Footer() {
           <div className="sm:col-span-2 lg:col-span-3">
             <FooterHeading>Our Partners</FooterHeading>
             <ul className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-3 gap-2">
-              {partners.map((p) => {
-                const tile = (
+              {partners.map((p) => (
+                <li key={p.name} className={demoTipHost}>
                   <span className="flex h-14 items-center justify-center rounded-lg bg-white p-2 transition-transform duration-200 hover:-translate-y-0.5">
                     <Image
                       src={assetUrl(p.logo)}
@@ -153,19 +156,9 @@ export default function Footer() {
                       className="max-h-10 w-auto object-contain"
                     />
                   </span>
-                );
-                return (
-                  <li key={p.name} title={p.name}>
-                    {p.url ? (
-                      <a href={p.url} target="_blank" rel="noopener noreferrer" aria-label={p.name}>
-                        {tile}
-                      </a>
-                    ) : (
-                      tile
-                    )}
-                  </li>
-                );
-              })}
+                  <DemoTip>{demoMessages.sponsor}</DemoTip>
+                </li>
+              ))}
             </ul>
           </div>
         </div>
@@ -174,7 +167,7 @@ export default function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 text-center sm:text-left text-xs text-white/60">
-          <p>© {new Date().getFullYear()} North East Football League. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Summit Football League. All rights reserved.</p>
         </div>
       </div>
     </footer>

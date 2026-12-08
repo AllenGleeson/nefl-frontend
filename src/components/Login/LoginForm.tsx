@@ -34,16 +34,16 @@ export default function LoginForm() {
       await new Promise(resolve => setTimeout(resolve, 1000));
       
       // Mock authentication logic
-      if (formData.email === 'admin@nefl.com' && formData.password === 'admin123') {
+      if (formData.email === 'admin@summitfl.example' && formData.password === 'admin123') {
         // Store auth data (in real app, use proper auth system)
-        localStorage.setItem('nefl_user', JSON.stringify({
+        localStorage.setItem('sfl_user', JSON.stringify({
           email: formData.email,
           role: 'admin',
           name: 'Admin User'
         }));
         router.push('/management');
-      } else if (formData.email === 'manager@nefl.com' && formData.password === 'manager123') {
-        localStorage.setItem('nefl_user', JSON.stringify({
+      } else if (formData.email === 'manager@summitfl.example' && formData.password === 'manager123') {
+        localStorage.setItem('sfl_user', JSON.stringify({
           email: formData.email,
           role: 'manager',
           name: 'Manager User'
@@ -139,8 +139,8 @@ export default function LoginForm() {
       <div className="mt-4 sm:mt-6 p-3 sm:p-4 bg-gray-50 rounded-lg">
         <p className="text-xs sm:text-sm text-gray-600 mb-2 font-medium">Demo Credentials:</p>
         <div className="text-xs text-gray-500 space-y-1">
-          <p className="break-all"><strong>Admin:</strong> admin@nefl.com / admin123</p>
-          <p className="break-all"><strong>Manager:</strong> manager@nefl.com / manager123</p>
+          <p className="break-all"><strong>Admin:</strong> admin@summitfl.example / admin123</p>
+          <p className="break-all"><strong>Manager:</strong> manager@summitfl.example / manager123</p>
         </div>
       </div>
     </form>

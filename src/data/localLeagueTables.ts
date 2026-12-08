@@ -1,5 +1,5 @@
 // src/data/localLeagueTables.ts
-// Local league tables for the NEFL clubs
+// Local league tables for the SFL clubs
 
 export type LocalTeam = {
   position: number;

@@ -20,7 +20,7 @@ const links = [
 function Logo({ size }: { size: number }) {
   return (
     <Image
-      src={assetUrl("/images/nefl-logo.webp")}
+      src={assetUrl("/images/sfl-logo.svg")}
       alt=""
       width={size}
       height={size}
@@ -78,12 +78,12 @@ export default function Nav() {
             <Link href="/" className="flex items-center gap-3 shrink-0 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-white">
               <Logo size={60} />
               <span className="hidden lg:flex flex-col leading-tight">
-                <span className="text-lg font-bold tracking-tight">North East Football League</span>
+                <span className="text-lg font-bold tracking-tight">Summit Football League</span>
                 <span className="text-xs font-medium text-[var(--md-primary-container)] tracking-wide">
-                  Incorporating MDL · Est. 1980
+                  Est. 1980
                 </span>
               </span>
-              <span className="sr-only lg:hidden">NEFL home</span>
+              <span className="sr-only lg:hidden">SFL home</span>
             </Link>
 
             {/* Desktop links */}
@@ -165,7 +165,7 @@ export default function Nav() {
           <div className="flex items-center justify-between h-20 px-4 border-b border-white/10">
             <Link href="/" className="flex items-center gap-3">
               <Logo size={48} />
-              <span className="font-bold leading-tight">North East<br />Football League</span>
+              <span className="font-bold leading-tight">Summit<br />Football League</span>
             </Link>
             <button
               type="button"

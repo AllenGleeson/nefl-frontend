@@ -4,41 +4,35 @@ import Image from "next/image";
 import { assetUrl } from "@/utils/assetUrl";
 import { Mail } from "lucide-react";
 import { buttonStyles } from "@/components/ui/Button";
+import DemoTip, { demoMessages, demoTipHost } from "@/components/ui/DemoTip";
 
 const sponsors = [
   {
     name: "FAI",
-    url: "https://www.fai.ie/",
     logo: assetUrl("/images/logos/fai.webp"),
   },
   {
     name: "Leinster FA",
-    url: "http://www.leinsterfa.ie/",
     logo: assetUrl("/images/logos/lfa.webp"),
   },
   {
     name: "O’Neills",
-    url: "https://www.oneills.com/shop-by-team/soccer.html",
     logo: assetUrl("/images/logos/oneills_logo.webp"),
   },
   {
     name: "Superior",
-    url: "https://nefl.ie", // replace with actual site
     logo: assetUrl("/images/logos/superior.webp"),
   },
   {
     name: "Conrad",
-    url: "https://nefl.ie", // replace with actual site
     logo: assetUrl("/images/logos/conrad.webp"),
   },
   {
     name: "UHY",
-    url: "https://nefl.ie", // replace with actual site
     logo: assetUrl("/images/logos/UHY_Logo.webp"),
   },
   {
     name: "PM Blinds",
-    url: "https://nefl.ie", // replace with actual site
     logo: assetUrl("/images/logos/pm-blinds.webp"),
   }
 ];
@@ -63,12 +57,9 @@ export default function Sponsors() {
               const shouldCenterMobile = isLastItem && sponsors.length % 3 === 1;
               
               return (
-              <a
+              <div
                 key={sponsor.name}
-                href={sponsor.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={`group flex justify-center items-center hover:opacity-80 transition-opacity duration-300 ${
+                className={`group flex justify-center items-center ${demoTipHost} hover:opacity-80 transition-opacity duration-300 ${
                   shouldCenterMobile ? 'col-start-2' : ''
                 }`}
                 style={{ 
@@ -87,7 +78,8 @@ export default function Sponsors() {
                     }}
                   />
                 </div>
-              </a>
+                <DemoTip>{demoMessages.sponsor}</DemoTip>
+              </div>
               );
             })}
           </div>
@@ -97,12 +89,9 @@ export default function Sponsors() {
             {/* First Row: First 4 items */}
             <div className="grid grid-cols-4 gap-4 sm:gap-6 md:gap-8 items-center mb-4 sm:mb-6 md:mb-8">
               {sponsors.slice(0, 4).map((sponsor, index) => (
-                <a
+                <div
                   key={sponsor.name}
-                  href={sponsor.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group flex justify-center items-center hover:opacity-80 transition-opacity duration-300"
+                  className={`group flex justify-center items-center hover:opacity-80 transition-opacity duration-300 ${demoTipHost}`}
                   style={{ 
                     animationDelay: `${index * 100}ms`
                   }}
@@ -119,19 +108,17 @@ export default function Sponsors() {
                       }}
                     />
                   </div>
-                </a>
+                  <DemoTip>{demoMessages.sponsor}</DemoTip>
+                </div>
               ))}
             </div>
 
             {/* Second Row: Last 3 items centered */}
             <div className="flex justify-center gap-4 sm:gap-6 md:gap-8">
               {sponsors.slice(4).map((sponsor, index) => (
-                <a
+                <div
                   key={sponsor.name}
-                  href={sponsor.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group flex justify-center items-center hover:opacity-80 transition-opacity duration-300"
+                  className={`group flex justify-center items-center hover:opacity-80 transition-opacity duration-300 ${demoTipHost}`}
                   style={{ 
                     animationDelay: `${(index + 4) * 100}ms`,
                     width: 'calc(25% - 0.75rem)'
@@ -149,7 +136,8 @@ export default function Sponsors() {
                       }}
                     />
                   </div>
-                </a>
+                  <DemoTip>{demoMessages.sponsor}</DemoTip>
+                </div>
               ))}
             </div>
           </div>
@@ -160,13 +148,11 @@ export default function Sponsors() {
           <p className="text-[var(--md-on-surface-variant)] mb-4">
             Interested in becoming a partner?
           </p>
-          <a
-            href="mailto:info@nefl.ie?subject=Partnership%20enquiry"
-            className={buttonStyles({ size: "lg" })}
-          >
+          <span className={buttonStyles({ size: "lg", className: demoTipHost })}>
             <Mail className="w-5 h-5" aria-hidden />
             Get in Touch
-          </a>
+            <DemoTip>{demoMessages.email}</DemoTip>
+          </span>
         </div>
       </div>
     </section>

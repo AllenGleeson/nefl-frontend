@@ -1,6 +1,10 @@
-# NEFL frontend
+# SFL frontend
 
-Website for the North East Football League. Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS v4.
+Website for the Summit Football League, a fictional league. Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS v4.
+
+**This is a display-only demo site** (it was built for a client who no longer needs it). The league name, contact details, news and about-page copy are placeholders (club names, badges and the roll of honour are still from the original client data).
+- Nothing may contact anyone or leave the site: no `mailto:`/`tel:` links, no external links, no working form submissions. Use `.example` domains for any email address.
+- Show these as non-link elements with the same styling, plus a tooltip from `DemoTip` (`@/components/ui/DemoTip`): add `demoTipHost` to the element and put `<DemoTip>{demoMessages.…}</DemoTip>` inside it. Add new messages to `demoMessages`.
 
 Scope is deliberately small: news, leagues, fixtures/results, clubs and an about page, plus management screens for those. There is no store, no statistics, and no player data anywhere. Clubs have details, leagues and a formation with positions only, and match pages show the score only. Don't reintroduce these without asking.
 
@@ -16,10 +20,9 @@ Scope is deliberately small: news, leagues, fixtures/results, clubs and an about
 - **Static export** (`output: "export"` in `next.config.ts`), deployed to GitHub Pages by `.github/workflows/deploy-gh-pages.yml` on every push to `main`.
   - No API routes, server actions, middleware, `cookies()`/`headers()`, or anything that needs a server at request time.
   - Every dynamic route (`[slug]`) must export `generateStaticParams`.
-  - `next/image` is unoptimized; remote images are only allowed from `i0.wp.com/nefl.ie/**`.
+  - `next/image` is unoptimized, and no remote image hosts are configured: put images in `public/images/`.
 - **The site lives under a base path** on GitHub Pages. Wrap every public asset path in `assetUrl()` from `@/utils/assetUrl` (e.g. `assetUrl("/images/img4.webp")`), including CSS `url(...)` in inline styles. Bare `/images/...` paths work locally but break once deployed.
-- **No backend yet.** All data is mock data in `src/data/`. Login is fake and stores the user in `localStorage` under `nefl_user`.
-- `Procfile` (`npm start`) is legacy and doesn't work with static export.
+- **No backend yet.** All data is mock data in `src/data/`. Login is fake and stores the user in `localStorage` under `sfl_user`.
 
 ## Code layout
 

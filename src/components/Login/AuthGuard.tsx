@@ -28,7 +28,7 @@ export default function AuthGuard({
           return;
         }
 
-        const userData = localStorage.getItem('nefl_user');
+        const userData = localStorage.getItem('sfl_user');
         if (!userData) {
           router.push(redirectTo);
           return;

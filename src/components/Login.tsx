@@ -35,7 +35,7 @@ export default function Login() {
     try {
       const result = await loginUser(email, password);
       // Store user data in localStorage
-      localStorage.setItem('nefl_user', JSON.stringify({
+      localStorage.setItem('sfl_user', JSON.stringify({
         email: email,
         role: result.role || 'viewer',
         name: result.name || 'User'
@@ -63,8 +63,8 @@ export default function Login() {
       <div className="w-full max-w-md">
         {/* Mobile Logo */}
         <div className="text-center mb-8">
-          <h1 className="text-4xl sm:text-5xl font-bold text-white mb-2">NEFL</h1>
-          <p className="text-blue-100 text-lg">North East Football League</p>
+          <h1 className="text-4xl sm:text-5xl font-bold text-white mb-2">SFL</h1>
+          <p className="text-blue-100 text-lg">Summit Football League</p>
         </div>
 
         {/* Auth Card */}

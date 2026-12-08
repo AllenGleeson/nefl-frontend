@@ -85,7 +85,7 @@ export const clubs: Club[] = [
       { date: "17/10/2025", opponent: "Rock Celtic FC", result: "3 - 1" },
     ],
     history: {
-      narrative: "Founded in 1975, Parkvilla FC has established itself as a dominant force in the NEFL Premier Division. The club combines excellent youth development with a strong senior team, consistently challenging for league honors.",
+      narrative: "Founded in 1975, Parkvilla FC has established itself as a dominant force in the SFL Premier Division. The club combines excellent youth development with a strong senior team, consistently challenging for league honors.",
     },
     formation: {
       id: "4-4-2",
@@ -106,9 +106,9 @@ export const clubs: Club[] = [
       ]
     },
     contacts: [
-      { name: "Tom Murphy", role: "Manager", phone: "087 123 4567", email: "manager@parkvillafc.ie" },
-      { name: "Mary Byrne", role: "Secretary", phone: "086 234 5678", email: "secretary@parkvillafc.ie" },
-      { name: "John Doyle", role: "Treasurer", email: "treasurer@parkvillafc.ie" },
+      { name: "Tom Murphy", role: "Manager", phone: "087 555 0101", email: "manager@parkvillafc.example" },
+      { name: "Mary Byrne", role: "Secretary", phone: "086 555 0102", email: "secretary@parkvillafc.example" },
+      { name: "John Doyle", role: "Treasurer", email: "treasurer@parkvillafc.example" },
     ],
     kit: {
       home: "/images/clublogos/parkvilla-fc-crest.webp",
@@ -227,7 +227,7 @@ export const clubs: Club[] = [
       { date: "31/10/2025", opponent: "Rock Celtic FC", result: "1 - 1" },
     ],
     history: {
-      narrative: "Established in 1972, Bellurgan United has a long tradition in the NEFL. The club focuses on youth development while maintaining competitive senior teams.",
+      narrative: "Established in 1972, Bellurgan United has a long tradition in the SFL. The club focuses on youth development while maintaining competitive senior teams.",
     },
   },
   {
@@ -459,7 +459,7 @@ export const clubs: Club[] = [
     leagues: ["UHY Farrelly Dawe White Premier Division"],
     founded: 1965,
     ground: "Glenmuir Ground",
-    bio: "Premier Division side with a long history in the NEFL. Known for their commitment to the local community.",
+    bio: "Premier Division side with a long history in the SFL. Known for their commitment to the local community.",
     website: "https://example.com/glenmuir-fc",
     fixtures: [
       { date: "22/08/2025", opponent: "Albion Rovers FC" },
@@ -468,7 +468,7 @@ export const clubs: Club[] = [
       { date: "24/10/2025", opponent: "Trim Celtic AFC" },
     ],
     history: {
-      narrative: "Established in 1965, Glenmuir FC has been a consistent presence in the NEFL. The club maintains strong community ties and focuses on developing local players.",
+      narrative: "Established in 1965, Glenmuir FC has been a consistent presence in the SFL. The club maintains strong community ties and focuses on developing local players.",
     },
   },
   {
@@ -530,7 +530,7 @@ export const clubs: Club[] = [
       { date: "24/10/2025", opponent: "Quay Celtic FC", result: "0 - 2" },
     ],
     history: {
-      narrative: "Established in 1970, Albion Rovers FC has a long tradition in the NEFL. The club continues to compete at the highest level while maintaining strong community ties.",
+      narrative: "Established in 1970, Albion Rovers FC has a long tradition in the SFL. The club continues to compete at the highest level while maintaining strong community ties.",
     },
   },
   {

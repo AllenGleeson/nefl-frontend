@@ -18,11 +18,11 @@ interface Team {
 
 export default function LeagueTable() {
   const [teams] = useState<Team[]>([
-    { position: 1, name: 'Manchester City', played: 20, won: 15, drawn: 3, lost: 2, goalsFor: 45, goalsAgainst: 15, goalDifference: 30, points: 48 },
-    { position: 2, name: 'Arsenal', played: 20, won: 14, drawn: 4, lost: 2, goalsFor: 42, goalsAgainst: 18, goalDifference: 24, points: 46 },
-    { position: 3, name: 'Liverpool', played: 20, won: 13, drawn: 5, lost: 2, goalsFor: 38, goalsAgainst: 20, goalDifference: 18, points: 44 },
-    { position: 4, name: 'Chelsea', played: 20, won: 12, drawn: 6, lost: 2, goalsFor: 35, goalsAgainst: 22, goalDifference: 13, points: 42 },
-    { position: 5, name: 'Tottenham', played: 20, won: 11, drawn: 7, lost: 2, goalsFor: 33, goalsAgainst: 25, goalDifference: 8, points: 40 }
+    { position: 1, name: 'Parkvilla FC', played: 20, won: 15, drawn: 3, lost: 2, goalsFor: 45, goalsAgainst: 15, goalDifference: 30, points: 48 },
+    { position: 2, name: 'Glenmuir FC', played: 20, won: 14, drawn: 4, lost: 2, goalsFor: 42, goalsAgainst: 18, goalDifference: 24, points: 46 },
+    { position: 3, name: 'Carrick Rovers AFC', played: 20, won: 13, drawn: 5, lost: 2, goalsFor: 38, goalsAgainst: 20, goalDifference: 18, points: 44 },
+    { position: 4, name: 'Albion Rovers FC', played: 20, won: 12, drawn: 6, lost: 2, goalsFor: 35, goalsAgainst: 22, goalDifference: 13, points: 42 },
+    { position: 5, name: 'Torro United FC', played: 20, won: 11, drawn: 7, lost: 2, goalsFor: 33, goalsAgainst: 25, goalDifference: 8, points: 40 }
   ]);
 
   return (

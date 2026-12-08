@@ -16,8 +16,8 @@ export default function AuthLayout({ children, title, subtitle, showRegisterLink
         <div className="absolute inset-0 bg-black/20"></div>
         <div className="relative z-10 flex flex-col justify-center items-center text-white p-8 xl:p-12">
           <div className="text-center mb-8">
-            <h1 className="text-5xl xl:text-6xl font-bold mb-4">NEFL</h1>
-            <p className="text-xl xl:text-2xl text-blue-100">North East Football League</p>
+            <h1 className="text-5xl xl:text-6xl font-bold mb-4">SFL</h1>
+            <p className="text-xl xl:text-2xl text-blue-100">Summit Football League</p>
           </div>
           <div className="text-center">
             <p className="text-base xl:text-lg text-blue-100 mb-6">
@@ -46,8 +46,8 @@ export default function AuthLayout({ children, title, subtitle, showRegisterLink
         <div className="w-full max-w-md">
           {/* Mobile/Tablet Logo */}
           <div className="lg:hidden text-center mb-6 sm:mb-8">
-            <h1 className="text-3xl sm:text-4xl font-bold text-white mb-2">NEFL</h1>
-            <p className="text-blue-100 text-sm sm:text-base">North East Football League</p>
+            <h1 className="text-3xl sm:text-4xl font-bold text-white mb-2">SFL</h1>
+            <p className="text-blue-100 text-sm sm:text-base">Summit Football League</p>
           </div>
 
           {/* Auth Card */}

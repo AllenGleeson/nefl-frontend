@@ -3,20 +3,20 @@ import { MapPin } from "lucide-react";
 import { assetUrl } from "@/utils/assetUrl";
 import { buttonStyles } from "@/components/ui/Button";
 import ClubSection from "./ClubSection";
+import DemoTip, { demoMessages, demoTipHost } from "@/components/ui/DemoTip";
 
 interface ClubGroundsProps {
   groundName: string;
   image?: string;
+  /** Club's own map link. Unused while the site is a display-only demo (directions are off). */
   mapsUrl?: string;
 }
 
-export default function ClubGrounds({ groundName, image, mapsUrl }: ClubGroundsProps) {
+export default function ClubGrounds({ groundName, image }: ClubGroundsProps) {
   // "Ireland" keeps Google from matching a ground with the same name elsewhere
   const query = encodeURIComponent(`${groundName}, Ireland`);
   // Keyless Google Maps embed, so it works on the static site
   const embedUrl = `https://www.google.com/maps?q=${query}&output=embed`;
-  // Use the club's own link if it has one, otherwise Google directions to the ground
-  const directions = mapsUrl ?? `https://www.google.com/maps/dir/?api=1&destination=${query}`;
 
   return (
     <ClubSection title="Home ground">
@@ -42,20 +42,18 @@ export default function ClubGrounds({ groundName, image, mapsUrl }: ClubGroundsP
         </div>
       )}
 
-      <a
-        href={directions}
-        target="_blank"
-        rel="noopener noreferrer"
+      <span
         // Dark blue, turning light blue on hover (the hover tokens are swapped just for this button)
         className={buttonStyles({
           variant: "tonal",
           size: "sm",
           className:
-            "mt-4 [--md-primary-container-hover:var(--md-primary)] hover:[--md-on-primary-container:var(--md-on-primary)]",
+            `mt-4 [--md-primary-container-hover:var(--md-primary)] hover:[--md-on-primary-container:var(--md-on-primary)] ${demoTipHost}`,
         })}
       >
         Get directions
-      </a>
+        <DemoTip>{demoMessages.directions}</DemoTip>
+      </span>
     </ClubSection>
   );
 }

@@ -5,6 +5,7 @@ import Image from 'next/image'
 import { ArrowLeft, Calendar, Tag } from 'lucide-react'
 import RelatedArticles from '@/components/News/NewsPost/RelatedArticles'
 import { assetUrl } from '@/utils/assetUrl'
+import type { NewsPost } from '@/data/newsPosts'
 
 interface PageProps {
   params: Promise<{
@@ -27,6 +28,8 @@ export default async function NewsArticlePage({ params }: PageProps) {
   if (!newsPost) {
     notFound()
   }
+
+  const copy = articleCopy(newsPost)
 
   return (
     <div className="min-h-screen bg-white">
@@ -83,7 +86,7 @@ export default async function NewsArticlePage({ params }: PageProps) {
           />
           </div>
           <p className="text-xs text-[var(--md-on-surface-variant)] mt-2 italic">
-            Photo credit: NEFL Official
+            Photo credit: SFL Official
           </p>
         </div>
 
@@ -98,103 +101,26 @@ export default async function NewsArticlePage({ params }: PageProps) {
 
           {/* Main Article Content */}
           <div className="space-y-6 text-[var(--md-on-surface)] leading-relaxed">
-            {/* Opening paragraph - typically the most important info */}
             <p className="text-lg font-medium text-[var(--md-on-surface)] leading-relaxed first-letter:text-6xl first-letter:font-bold first-letter:text-[var(--md-primary)] first-letter:float-left first-letter:mr-3 first-letter:leading-none">
-              {newsPost.title.includes('WATCH') 
-                ? `In what proved to be an electrifying encounter, ${newsPost.excerpt.split(' from ')[1]?.split(' game')[0] || 'the match'} delivered exactly what fans had hoped for. The intensity was palpable from the opening whistle, with both sides showing their intent to take control of the game.`
-                : newsPost.title.includes('Fixtures')
-                ? `The NEFL has released the latest batch of confirmed fixtures for the upcoming matchweek, bringing excitement and anticipation for clubs and supporters alike. ${newsPost.excerpt}`
-                : newsPost.title.includes('Preview')
-                ? `As anticipation builds ahead of what promises to be a thrilling encounter, ${newsPost.excerpt} Both teams have been preparing meticulously, and the stage is set for what could be one of the matches of the season.`
-                : newsPost.title.includes('Transfer')
-                ? `The transfer window has once again proven to be a period of significant activity across the NEFL, with clubs making strategic moves to strengthen their squads. ${newsPost.excerpt}`
-                : `In a development that has captured the attention of the NEFL community, ${newsPost.excerpt.toLowerCase()} This story continues to unfold as more details emerge from various sources close to the matter.`
-              }
+              {copy.intro}
             </p>
 
-            {/* Body paragraphs */}
-            <p className="text-base leading-7 text-[var(--md-on-surface)]">
-              {newsPost.title.includes('WATCH')
-                ? `The match showcased exceptional skill and determination from both teams, with moments of brilliance that kept spectators on the edge of their seats throughout the contest. Tactical battles unfolded across the pitch, with managers making crucial decisions that would ultimately shape the outcome. The commitment shown by every player was evident, reflecting the competitive nature of the league.`
-                : newsPost.title.includes('Fixtures')
-                ? `Clubs across all divisions will be looking to capitalize on these upcoming opportunities, with crucial points at stake in the race for league positions and cup progression. The fixture list has been carefully balanced to ensure fairness and competitive balance throughout the season. Supporters are already making plans to attend what promise to be exciting contests.`
-                : newsPost.title.includes('Preview')
-                ? `Team preparations have been intensive, with both sides analyzing their opponents' recent performances and tactical approaches. Injury updates, player availability, and potential lineup changes are all factors that could influence the final result. The tactical chess match between the coaching staffs will be fascinating to observe.`
-                : newsPost.title.includes('Transfer')
-                ? `This transfer activity reflects the ambition of clubs looking to strengthen their positions, whether they're challenging for titles, fighting relegation, or building for the future. The investments made during this window demonstrate the competitive nature of the league and the commitment of club owners to success.`
-                : `The implications of this development are far-reaching, affecting not just the immediate participants but potentially shaping the landscape of the league in the weeks and months ahead. Stakeholders are closely monitoring the situation, with many eager to see how events will unfold and what the long-term impact might be.`
-              }
-            </p>
+            <p className="text-base leading-7 text-[var(--md-on-surface)]">{copy.body}</p>
 
-            {/* Quote block */}
             <blockquote className="border-l-4 border-[var(--md-primary)] pl-6 py-4 my-8 bg-[var(--md-surface-container-low)] italic text-[var(--md-on-surface)]">
-              <p className="text-lg mb-2">
-                &ldquo;{newsPost.title.includes('WATCH')
-                  ? 'The quality of football on display today was exceptional. Both teams played their part in what was a truly entertaining match.'
-                  : newsPost.title.includes('Fixtures')
-                  ? 'These fixtures represent crucial opportunities for every club. Every point matters at this stage of the season.'
-                  : newsPost.title.includes('Preview')
-                  ? 'We expect a closely contested match. Both teams have quality players who can make the difference.'
-                  : 'This development shows the continued growth and professionalism within the NEFL. We\'re building something special here.'
-                }&rdquo;
-              </p>
-              <footer className="text-sm text-[var(--md-on-surface-variant)] mt-2 not-italic">
-                — NEFL Official Spokesperson
-              </footer>
+              <p className="text-lg mb-2">&ldquo;{copy.quote}&rdquo;</p>
+              <footer className="text-sm text-[var(--md-on-surface-variant)] mt-2 not-italic">— {copy.quoteBy}</footer>
             </blockquote>
 
-            {/* Additional paragraphs */}
-            <p className="text-base leading-7 text-[var(--md-on-surface)]">
-              {newsPost.title.includes('WATCH')
-                ? `For those who missed the live action, the extended highlights package captures all the key moments, including stunning goals, crucial saves, and game-changing tackles. The video coverage provides multiple angles and expert commentary, offering viewers an in-depth look at how the match unfolded. This level of coverage has become a hallmark of NEFL.TV's commitment to bringing fans closer to the action.`
-                : newsPost.title.includes('Fixtures')
-                ? `Fixture scheduling takes into account various factors including travel distances, player welfare, and broadcast requirements. The league works closely with clubs to ensure that the schedule is as fair and balanced as possible. Any postponements or rescheduled matches are communicated promptly to ensure fans can plan accordingly.`
-                : newsPost.title.includes('Preview')
-                ? `Historical encounters between these sides have often produced memorable moments, and there's every reason to believe this latest meeting could add another chapter to their storied rivalry. Form guides, head-to-head records, and current league positions all add layers of intrigue to what is shaping up to be a compelling contest.`
-                : newsPost.title.includes('Transfer')
-                ? `The financial aspects of these moves are significant, with clubs investing substantial resources to secure their targets. These investments reflect confidence in the league's future and demonstrate the economic vitality of football at this level. Long-term planning and strategic thinking are evident in many of these decisions.`
-                : `Community engagement and fan support continue to be fundamental to the league's success. The passion shown by supporters across all divisions helps drive the sport forward and creates an atmosphere that makes the NEFL a special place to play and watch football.`
-              }
-            </p>
+            <p className="text-base leading-7 text-[var(--md-on-surface)]">{copy.more}</p>
 
-            {/* Subheading and details */}
             <h2 className="text-2xl font-bold text-[var(--md-on-surface)] mt-10 mb-4 pt-6 border-t border-[var(--md-outline-variant)]">
-              {newsPost.title.includes('WATCH') 
-                ? 'Match Analysis'
-                : newsPost.title.includes('Fixtures')
-                ? 'What to Expect'
-                : newsPost.title.includes('Preview')
-                ? 'Key Factors'
-                : 'Looking Ahead'
-              }
+              {copy.heading}
             </h2>
-            
-            <p className="text-base leading-7 text-[var(--md-on-surface)]">
-              {newsPost.title.includes('WATCH')
-                ? `Detailed analysis reveals the tactical nuances that shaped this encounter. Set pieces, counter-attacking play, and defensive organization all played crucial roles. The individual performances of key players were instrumental, with standout contributions that deserve recognition. The refereeing decisions and their impact on the flow of the game also warrant discussion, as they contributed to the overall narrative of the match.`
-                : newsPost.title.includes('Fixtures')
-                ? `These upcoming matches will test teams in different ways, from handling pressure situations to adapting to various tactical approaches from opponents. For supporters, it's an opportunity to see their teams in action and play their part in creating the vibrant atmosphere that makes NEFL matches special. The stakes remain high across all competitions.`
-                : newsPost.title.includes('Preview')
-                ? `Weather conditions, pitch quality, and home advantage could all factor into the outcome. The psychological aspect of the match shouldn't be underestimated either, with confidence levels, recent results, and team morale all potentially influencing performances. The manager's team selection and in-game tactical adjustments will be crucial.`
-                : newsPost.title.includes('Transfer')
-                ? `Fans will be eager to see how new signings integrate into their respective squads and what impact they can make on the pitch. The bedding-in period for new players is always interesting to observe, as they adapt to new teammates, tactics, and the overall culture of their new clubs. Success in the transfer market often translates to success on the field.`
-                : `As we move forward, the focus remains on maintaining the high standards that have been established while continuing to innovate and improve. The dedication of everyone involved - from players and coaches to administrators and volunteers - ensures that the NEFL remains at the forefront of grassroots football development.`
-              }
-            </p>
 
-            {/* Closing paragraph */}
-            <p className="text-base leading-7 text-[var(--md-on-surface)] pt-4">
-              {newsPost.title.includes('WATCH')
-                ? `The full match highlights are now available on NEFL.TV, where subscribers can relive all the action from multiple camera angles with expert analysis. This comprehensive coverage ensures that no one misses out on the excitement and drama that unfolded throughout the ninety minutes of play.`
-                : newsPost.title.includes('Fixtures')
-                ? `Further updates and any changes to the fixture schedule will be communicated through official NEFL channels. Clubs are reminded to keep their supporters informed through their own communication channels as well.`
-                : newsPost.title.includes('Preview')
-                ? `As kickoff approaches, anticipation continues to build. Both sets of supporters will be hoping for a performance that does justice to the occasion and provides entertainment worthy of this level of competition.`
-                : newsPost.title.includes('Transfer')
-                ? `The transfer window's impact will be measured over the coming months, but early signs suggest that clubs have made astute investments that could prove crucial in achieving their season's objectives.`
-                : `Stay tuned to NEFL official channels for the latest updates on this developing story and all other league news.`
-              }
-            </p>
+            <p className="text-base leading-7 text-[var(--md-on-surface)]">{copy.detail}</p>
+
+            <p className="text-base leading-7 text-[var(--md-on-surface)] pt-4">{copy.closing}</p>
           </div>
         </article>
 
@@ -203,6 +129,87 @@ export default async function NewsArticlePage({ params }: PageProps) {
       </div>
     </div>
   )
+}
+
+type ArticleCopy = {
+  intro: string
+  body: string
+  quote: string
+  quoteBy: string
+  more: string
+  heading: string
+  detail: string
+  closing: string
+}
+
+// Placeholder article text (the site is a display-only demo). Each kind of
+// story gets its own wording; the excerpt in the highlighted box above says
+// what the story is about.
+function articleCopy(post: NewsPost): ArticleCopy {
+  const { title } = post
+
+  if (title.includes('WATCH')) {
+    return {
+      intro: 'Goals, near misses and a big crowd on the sideline: this was the kind of game that shows why people love local football.',
+      body: 'Both sides went for it from the first whistle, and the lead changed hands more than once. Neither manager was happy with the defending, but nobody watching was complaining.',
+      quote: "That's as entertaining a game as we've had all season. Credit to both teams for the way they played it.",
+      quoteBy: 'Match referee',
+      more: 'The highlights were filmed by a club volunteer and cover every goal, along with the best of the chances and saves.',
+      heading: 'What it means',
+      detail: 'The result tightens things in the table, and both clubs have a busy run of fixtures ahead. The return game later in the season is already one to look forward to.',
+      closing: 'Thanks to everyone who came out to support, and to the volunteers who made the day happen.',
+    }
+  }
+
+  if (title.includes('Preview')) {
+    return {
+      intro: "It's the biggest day of the season for both clubs, and supporters are expected in good numbers at Summit Park.",
+      body: 'Both teams have come through tough draws to get here, and both have players back from injury for the final. The managers have kept their line-ups close to their chests.',
+      quote: "We'll treat it like any other game, but everyone knows what a final means to this club and this town.",
+      quoteBy: 'Club manager',
+      more: 'The last meeting between the sides finished level, so there is little to separate them on form.',
+      heading: 'Matchday information',
+      detail: 'Kick-off is at 2pm. Entry is free for under-16s, parking is available on site, and the bar and tea hut will be open before and after the game.',
+      closing: 'The cup will be presented on the pitch after the final whistle. Come along and support your team.',
+    }
+  }
+
+  if (title.startsWith('Match Report')) {
+    return {
+      intro: 'Nobody who was there will forget this one in a hurry.',
+      body: 'The home side led at the break and looked comfortable, but the visitors changed shape after half time and took over. Once the equaliser went in, the goals kept coming.',
+      quote: "At half time we just told the lads to keep playing. They never stopped believing, and that's what won it.",
+      quoteBy: 'Away team manager',
+      more: 'The home side will take some positives from a strong first half, but the defeat leaves them with work to do before next weekend.',
+      heading: 'Up next',
+      detail: 'Both clubs are back in league action next weekend, with home games for each.',
+      closing: 'Full results and the updated table are on the fixtures and leagues pages.',
+    }
+  }
+
+  if (title.includes('Fixtures')) {
+    return {
+      intro: 'The latest fixtures are now confirmed. Check the details carefully, as kick-off times and venues can change.',
+      body: 'Fixtures are arranged by the league with each club, taking into account pitch availability, travel and the cup calendar.',
+      quote: 'We ask every club to confirm pitch availability early in the week, so we can let everyone know about changes in good time.',
+      quoteBy: 'League fixtures secretary',
+      more: "If a game is called off because of the weather, the home club tells the league and their opponents, and the game is rescheduled as soon as possible.",
+      heading: 'Staying up to date',
+      detail: 'The fixtures page is updated as soon as changes are confirmed. Clubs should also share updates with their own players and supporters.',
+      closing: 'Good luck to all clubs in the games ahead.',
+    }
+  }
+
+  return {
+    intro: "Here's the latest from around the league.",
+    body: 'The league is run by volunteers on behalf of its member clubs, and news like this is shared with every club secretary as well as here on the website.',
+    quote: "None of this happens without the people who give up their time every week. We're lucky to have them.",
+    quoteBy: 'League chairperson',
+    more: 'If you have questions, contact your club secretary in the first instance, or get in touch with the league directly.',
+    heading: 'Get involved',
+    detail: 'Clubs are always looking for players, coaches, referees and volunteers. If you would like to help, contact your local club or the league office.',
+    closing: 'Keep an eye on the news page for more updates through the season.',
+  }
 }
 
 // Generate metadata for SEO
@@ -217,7 +224,7 @@ export async function generateMetadata({ params }: PageProps) {
   }
 
   return {
-    title: `${newsPost.title} | NEFL News`,
+    title: `${newsPost.title} | SFL News`,
     description: newsPost.excerpt,
     openGraph: {
       title: newsPost.title,

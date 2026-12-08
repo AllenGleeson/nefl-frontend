@@ -5,7 +5,7 @@ import AuthLayout from "@/components/Login/AuthLayout";
 export default function RegisterPage() {
   return (
     <AuthLayout
-      title="Join NEFL"
+      title="Join SFL"
       subtitle="Create your account to get started"
       showRegisterLink={false}
     >

@@ -31,9 +31,9 @@ export const teamOptions = [...clubs.map((c) => c.name)].sort((a, b) => a.locale
 /** League names as used on fixtures ("Premier Division", "Division 1"…) in division order */
 export const leagueOptions = Array.from(new Set(leaguesInDivisionOrder.map(shortLeagueName)));
 
-/** Every club ground plus the league's own MDL grounds, A–Z */
+/** Every club ground plus the league's own grounds, A–Z */
 export const venueOptions = Array.from(
-  new Set(["MDL Grounds, Navan", ...clubs.map((c) => c.grounds?.name ?? c.ground).filter(Boolean)])
+  new Set(["Summit Park", ...clubs.map((c) => c.grounds?.name ?? c.ground).filter(Boolean)])
 ).sort((a, b) => a.localeCompare(b));
 
 /** Make sure a saved value that isn't in the standard list still shows as an option */

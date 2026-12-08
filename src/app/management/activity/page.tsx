@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { AdminPageHeader, AdminSection } from "@/components/Management/AdminUI";
 import ActivityLog from "@/components/Management/Activity/ActivityLog";
 
-export const metadata: Metadata = { title: "Activity | NEFL Admin" };
+export const metadata: Metadata = { title: "Activity | SFL Admin" };
 
 export default function ActivityPage() {
   return (

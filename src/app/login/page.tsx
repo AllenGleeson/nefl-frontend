@@ -6,7 +6,7 @@ export default function LoginPage() {
   return (
     <AuthLayout
       title="Welcome Back"
-      subtitle="Sign in to your NEFL account"
+      subtitle="Sign in to your SFL account"
       showRegisterLink={true}
     >
       <LoginForm />

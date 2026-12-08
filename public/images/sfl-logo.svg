@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Summit Football League">
+  <circle cx="60" cy="60" r="57" fill="#ffffff"/>
+  <circle cx="60" cy="60" r="51" fill="#003546"/>
+  <circle cx="60" cy="60" r="51" fill="none" stroke="#8BD0EF" stroke-width="2"/>
+  <!-- Peaks -->
+  <path d="M22 78 L46 42 L58 58 L70 36 L98 78 Z" fill="#ffffff"/>
+  <path d="M70 36 L77 46 L72 44 L68 49 L64 45 Z" fill="#8BD0EF"/>
+  <path d="M46 42 L51 50 L47 48 L43 52 Z" fill="#8BD0EF"/>
+  <!-- Ball -->
+  <circle cx="60" cy="80" r="11" fill="#ffffff" stroke="#003546" stroke-width="2"/>
+  <path d="M60 74.5 L64.8 78 L63 83.6 L57 83.6 L55.2 78 Z" fill="#003546"/>
+  <text x="60" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffffff" letter-spacing="2">SFL</text>
+  <text x="60" y="104" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="700" fill="#8BD0EF" letter-spacing="1.5">EST 1980</text>
+</svg>

@@ -22,7 +22,7 @@ export default function ProtectedRoute({ children, requiredRole }: ProtectedRout
       }
 
       try {
-        const userData = localStorage.getItem('nefl_user');
+        const userData = localStorage.getItem('sfl_user');
         if (!userData) {
           router.push('/login');
           return;

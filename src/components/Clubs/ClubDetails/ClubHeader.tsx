@@ -7,6 +7,7 @@ import { byDivision, leagueLabel } from "@/utils/leagueNames";
 import { getLeagueLogo } from "@/utils/leagueLogos";
 import { buttonStyles } from "@/components/ui/Button";
 import { assetUrl } from "@/utils/assetUrl";
+import DemoTip, { demoMessages, demoTipHost } from "@/components/ui/DemoTip";
 
 /** Medal colours for the top three; everyone else gets a plain badge */
 const MEDALS: Record<number, { className: string; label: string }> = {
@@ -87,17 +88,15 @@ export default function ClubHeader({ club }: { club: Club }) {
           {socials.length > 0 && (
             <div className="mt-5 flex flex-wrap gap-2">
               {socials.map((s) => (
-                <a
+                <span
                   key={s.label}
-                  href={s.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  role="img"
                   aria-label={`${name} on ${s.label}`}
-                  title={s.label}
-                  className={buttonStyles({ variant: "glass", size: "icon-sm" })}
+                  className={buttonStyles({ variant: "glass", size: "icon-sm", className: demoTipHost })}
                 >
                   {s.icon}
-                </a>
+                  <DemoTip>{demoMessages.link}</DemoTip>
+                </span>
               ))}
             </div>
           )}
